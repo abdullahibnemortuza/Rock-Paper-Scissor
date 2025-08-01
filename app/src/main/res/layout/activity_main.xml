@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    android:background="#F8F8F8">
+
+    <!-- Score -->
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rock Paper Scissors"
+        android:textStyle="bold"
+        android:textSize="24sp"
+        android:layout_marginTop="80dp"/>
+
+    <TextView
+        android:id="@+id/score"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="You 0 - 0 Computer"
+        android:textSize="18sp"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Choice area -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="30dp">
+
+        <!-- You -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginEnd="30dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="You"
+                android:textSize="18sp"/>
+
+            <ImageView
+                android:id="@+id/ivPlayer"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/ic_rock"
+                android:layout_marginTop="10dp"/>
+        </LinearLayout>
+
+        <!-- VS -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="VS"
+            android:textSize="20sp"
+            android:textColor="#FF5555"/>
+
+        <!-- Computer -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginStart="30dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Computer"
+                android:textSize="18sp"/>
+
+            <ImageView
+                android:id="@+id/ivComputer"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/ic_question"
+                android:layout_marginTop="10dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Result -->
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Make your move!"
+        android:textStyle="bold"
+        android:textColor="#FF0000"
+        android:textSize="20sp"
+        android:layout_marginTop="20dp"/>
+
+    <!-- Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="20dp">
+
+        <Button
+            android:id="@+id/btnRock"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="#3FC1A3"
+            android:layout_marginEnd="4dp"
+            android:text="Rock" />
+
+        <Button
+            android:id="@+id/btnPaper"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="#3FC1A3"
+            android:layout_marginEnd="4dp"
+            android:text="Paper" />
+
+        <Button
+            android:id="@+id/btnScissors"
+            android:layout_width="0dp"
+            android:backgroundTint="#3FC1A3"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Scissors" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnPlayAgain"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Play Again"
+        android:backgroundTint="#3FC164"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>
